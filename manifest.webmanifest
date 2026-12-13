@@ -1,0 +1,14 @@
+{
+  "name": "HAYU — Haku + Yumi",
+  "short_name": "HAYU",
+  "description": "Centro di controllo per Haku, Yumi e tutta la casa.",
+  "lang": "it",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#050208",
+  "theme_color": "#0a0618",
+  "icons": [
+    { "src": "/public/brand/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

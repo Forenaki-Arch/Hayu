@@ -1,0 +1,12 @@
+{
+  "name": "hayu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HAYU — Haku + Yumi: cyberpunk cats and home command center PWA",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node tests/logic.test.js && node tests/push.test.js",
+    "dev": "python3 -m http.server 8000"
+  },
+  "dependencies": { "@vercel/blob": "^2.9.0", "web-push": "^4.0.0" }
+}

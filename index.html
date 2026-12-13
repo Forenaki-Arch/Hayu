@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HAYU — Haku + Yumi · Casa e gatti</title>
+<meta name="description" content="HAYU: centro di controllo cyberpunk per Haku, Yumi e tutta la casa. Pasti, scorte, lettiere, manutenzione, dispositivi e scene.">
+<meta name="theme-color" content="#0a0618">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/public/brand/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/public/brand/logo.svg">
+<link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body>
+<div class="grid-bg"></div>
+<div id="loader" aria-label="Caricamento HAYU">
+  <img class="loader-logo" src="/public/brand/logo.svg" alt="Logo HAYU">
+  <div class="loader-bar"><i id="loader-fill"></i></div>
+  <p id="loader-text">Avvio sistemi…</p>
+</div>
+
+<header>
+  <img src="/public/brand/logo.svg" alt="">
+  <div><h1>HAYU</h1><div class="sub">Haku + Yumi · Casa OS</div></div>
+  <div class="spacer"></div>
+  <div class="who-toggle" role="group" aria-label="Chi sei">
+    <button id="who-enzo">Enzo</button><button id="who-alessia">Alessia</button>
+  </div>
+</header>
+
+<main id="viewport">
+<div id="track">
+  <section class="panel" id="panel-home" aria-label="Casa 3D"></section>
+  <section class="panel" id="panel-cats" aria-label="Gatti"></section>
+  <section class="panel" id="panel-stocks" aria-label="Scorte e spesa"></section>
+  <section class="panel" id="panel-homeplus" aria-label="Manutenzione e spese"></section>
+  <section class="panel" id="panel-me" aria-label="Profilo e giochi"></section>
+</div>
+</main>
+
+<nav id="tabbar" aria-label="Sezioni">
+  <div id="nav-pill"></div>
+  <button data-tab="0"><span class="ic">🏠</span>Casa</button>
+  <button data-tab="1"><span class="ic">🐱</span>Gatti</button>
+  <button data-tab="2"><span class="ic">📦</span>Scorte</button>
+  <button data-tab="3"><span class="ic">🛠️</span>Casa+</button>
+  <button data-tab="4"><span class="ic">🏆</span>Io</button>
+</nav>
+
+<div id="toasts"></div>
+<dialog id="modal"></dialog>
+
+<script src="/assets/js/logic.js"></script>
+<script src="/assets/js/data.js"></script>
+<script src="/assets/js/house3d.js"></script>
+<script src="/assets/js/notify.js"></script>
+<script src="/assets/js/app.js"></script>
+</body>
+</html>
